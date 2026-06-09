@@ -1,0 +1,264 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://embed.fbsbx.com/playables/view/1005755671815656/?ext=1788739268&hash=Q92gDAGgfxIGZIApBa9GrjQL2JPY
+Subject: =?utf-8?Q?CV=20Maker=20Offline=20-=2012=20Mod=C3=A8les?=
+Date: Tue, 9 Jun 2026 01:07:34 +0100
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--q7KbtSF61qZRPB7g5wTPBgXZzxW5EWfT7N89qQ2F2h----"
+
+
+------MultipartBoundary--q7KbtSF61qZRPB7g5wTPBgXZzxW5EWfT7N89qQ2F2h----
+Content-Type: text/html
+Content-ID: <frame-19D5A3FB175C4FF3F0378E56EA75D37D@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://embed.fbsbx.com/playables/view/1005755671815656/?ext=1788739268&hash=Q92gDAGgfxIGZIApBa9GrjQL2JPY
+
+<!DOCTYPE html><html lang="fr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-3201d5b2-9d7b-452a-82a1-43b0946e219d@mhtml.blink" />
+<!-- Playables SDK -->
+
+<!-- PLAYABLE_TOUCH_PATCH_V1 -->
+
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>CV Maker Offline - 12 Modèles</title>
+
+</head>
+<body>
+<header><h1>CV Maker Offline • 12 modèles • Sans Internet</h1></header>
+
+<div class="container">
+ <div class="card">
+  <h2>1. Tes infos</h2>
+  <label>Photo</label><input type="file" id="photo" accept="image/*">
+  <div class="grid2">
+   <div><label>Prénom</label><input id="prenom" placeholder="Oumar"></div>
+   <div><label>Nom</label><input id="nom" placeholder="Ahmat"></div>
+  </div>
+  <label>Titre professionnel</label><input id="titre" placeholder="Développeur Mobile">
+  <div class="grid2">
+   <div><label>Téléphone</label><input id="tel" placeholder="+235..."></div>
+   <div><label>Email</label><input id="email" placeholder="email@exemple.com"></div>
+  </div>
+  <label>Adresse</label><input id="adresse" placeholder="N'Djamena, Tchad">
+  <label>LinkedIn / Portfolio</label><input id="link" placeholder="linkedin.com/in/...">
+  <label>Profil</label><textarea id="profil" placeholder="Résumé en 3-4 lignes..."></textarea>
+
+  <h2 style="margin-top:16px">2. Expériences</h2>
+  <div id="exps"></div>
+  <button class="btn btn-light">+ Ajouter expérience</button>
+
+  <h2 style="margin-top:16px">3. Formations</h2>
+  <div id="forms"></div>
+  <button class="btn btn-light">+ Ajouter formation</button>
+
+  <h2 style="margin-top:16px">4. Compétences</h2>
+  <div id="skills"></div>
+  <button class="btn btn-light">+ Ajouter compétence</button>
+
+  <h2 style="margin-top:16px">5. Langues</h2>
+  <input id="langues" placeholder="Français (natif), Anglais (B2), Arabe">
+
+  <div style="margin-top:16px">
+   <button class="btn btn-primary">💾 Sauvegarder</button>
+   <button class="btn btn-light">Exemple</button>
+   <button class="btn btn-light">Effacer</button>
+  </div>
+ </div>
+
+ <div class="preview-wrap">
+  <div class="toolbar">
+   <strong style="margin-right:auto">Modèle:</strong>
+   <div class="templates" style="flex:1">
+    <div class="tpl active" data-t="1">1 Classique</div>
+    <div class="tpl" data-t="2">2 Moderne</div>
+    <div class="tpl" data-t="3">3 Minimal</div>
+    <div class="tpl" data-t="4">4 Élégant</div>
+    <div class="tpl" data-t="5">5 Créatif</div>
+    <div class="tpl" data-t="6">6 Tech</div>
+    <div class="tpl" data-t="7">7 Corporate</div>
+    <div class="tpl" data-t="8">8 Timeline</div>
+    <div class="tpl" data-t="9">9 Skills</div>
+    <div class="tpl" data-t="10">10 Dégradé</div>
+    <div class="tpl" data-t="11">11 Dark</div>
+    <div class="tpl" data-t="12">12 Compact</div>
+   </div>
+   <button class="btn btn-primary">📄 Exporter PDF</button>
+  </div>
+  <div class="cv-page">
+   <div id="cv" class="cv t1"></div>
+  </div>
+ </div>
+</div>
+
+
+
+
+</body></html>
+------MultipartBoundary--q7KbtSF61qZRPB7g5wTPBgXZzxW5EWfT7N89qQ2F2h----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-3201d5b2-9d7b-452a-82a1-43b0946e219d@mhtml.blink
+
+@charset "utf-8";
+
+* { box-sizing: border-box; margin: 0px; padding: 0px; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial; }
+
+body { background: rgb(241, 245, 249); color: rgb(15, 23, 42); }
+
+header { background: rgb(15, 23, 42); color: white; padding: 14px; text-align: center; position: sticky; top: 0px; z-index: 10; }
+
+header h1 { font-size: 18px; }
+
+.container { max-width: 1200px; margin: auto; padding: 12px; display: grid; grid-template-columns: 1fr; gap: 12px; }
+
+@media (min-width: 900px) {
+  .container { grid-template-columns: 380px 1fr; }
+}
+
+.card { background: white; border-radius: 16px; padding: 16px; box-shadow: rgba(0, 0, 0, 0.06) 0px 4px 12px; }
+
+h2 { font-size: 16px; margin-bottom: 10px; color: rgb(15, 23, 42); }
+
+label { display: block; font-size: 13px; margin: 8px 0px 4px; color: rgb(51, 65, 85); }
+
+input, textarea, select { width: 100%; padding: 10px; border: 1px solid rgb(203, 213, 225); border-radius: 10px; font-size: 14px; background: rgb(248, 250, 252); }
+
+textarea { min-height: 70px; }
+
+.btn { padding: 10px 14px; border: none; border-radius: 10px; font-size: 14px; cursor: pointer; margin: 4px 4px 4px 0px; }
+
+.btn-primary { background: rgb(15, 23, 42); color: white; }
+
+.btn-light { background: rgb(226, 232, 240); }
+
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+
+.templates { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 8px 0px; }
+
+.tpl { border: 2px solid rgb(226, 232, 240); border-radius: 10px; padding: 8px; text-align: center; font-size: 12px; cursor: pointer; }
+
+.tpl.active { border-color: rgb(15, 23, 42); background: rgb(15, 23, 42); color: white; }
+
+.preview-wrap { background: white; border-radius: 16px; padding: 0px; overflow: hidden; box-shadow: rgba(0, 0, 0, 0.06) 0px 4px 12px; }
+
+.toolbar { display: flex; gap: 6px; padding: 10px; border-bottom: 1px solid rgb(226, 232, 240); flex-wrap: wrap; }
+
+.cv-page { width: 210mm; min-height: 297mm; padding: 18mm; margin: auto; background: white; color: rgb(17, 17, 17); transform-origin: center top; }
+
+@media (max-width: 900px) {
+  .cv-page { width: 100%; min-height: auto; padding: 16px; transform: scale(1); }
+}
+
+.cv { display: grid; gap: 16px; }
+
+.cv h3 { margin: 8px 0px 4px; font-size: 15px; text-transform: uppercase; letter-spacing: 0.5px; }
+
+.cv .item { margin-bottom: 8px; }
+
+.cv .meta { font-size: 12px; color: rgb(100, 116, 139); }
+
+.skill-bar { background: rgb(226, 232, 240); height: 6px; border-radius: 4px; overflow: hidden; margin-top: 4px; }
+
+.skill-bar span { display: block; height: 100%; }
+
+.t1 { grid-template-columns: 1.2fr 2fr; }
+
+.t1 .side { border-right: 2px solid rgb(226, 232, 240); padding-right: 16px; }
+
+.t1 h1 { font-family: Georgia, serif; font-size: 26px; }
+
+.t1 .skill-bar span { background: rgb(15, 23, 42); }
+
+.t2 .header { background: rgb(37, 99, 235); color: white; margin: -18mm -18mm 16px; padding: 18mm; border-radius: 0px; }
+
+.t2 h1 { font-size: 28px; }
+
+.t2 .skill-bar span { background: rgb(37, 99, 235); }
+
+.t3 { font-family: Inter, system-ui; }
+
+.t3 h1 { font-weight: 300; font-size: 30px; letter-spacing: -0.5px; }
+
+.t3 h3 { border-bottom: 1px solid rgb(226, 232, 240); padding-bottom: 4px; font-weight: 500; }
+
+.t3 .skill-bar span { background: rgb(100, 116, 139); }
+
+.t4 { background: rgb(11, 11, 11); color: rgb(245, 245, 244); }
+
+.t4 .header { border-bottom: 2px solid rgb(212, 175, 55); padding-bottom: 12px; }
+
+.t4 h1 { color: rgb(212, 175, 55); font-family: Georgia, serif; }
+
+.t4 h3 { color: rgb(212, 175, 55); }
+
+.t4 .skill-bar { background: rgb(51, 51, 51); }
+
+.t4 .skill-bar span { background: rgb(212, 175, 55); }
+
+.t5 { grid-template-columns: 200px 1fr; gap: 0px; }
+
+.t5 .side { background: rgb(124, 58, 237); color: white; margin: -18mm 0px -18mm -18mm; padding: 18mm; }
+
+.t5 h1 { font-size: 22px; }
+
+.t5 .skill-bar { background: rgba(255, 255, 255, 0.3); }
+
+.t5 .skill-bar span { background: white; }
+
+.t6 { background: rgb(15, 23, 42); color: rgb(226, 232, 240); }
+
+.t6 h1 { color: rgb(34, 211, 238); font-family: monospace; }
+
+.t6 h3 { color: rgb(34, 211, 238); }
+
+.t6 .skill-bar { background: rgb(30, 41, 59); }
+
+.t6 .skill-bar span { background: rgb(34, 211, 238); }
+
+.t7 .header { display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid rgb(30, 64, 175); padding-bottom: 10px; }
+
+.t7 h1 { color: rgb(30, 64, 175); }
+
+.t7 .skill-bar span { background: rgb(30, 64, 175); }
+
+.t8 .exp { border-left: 2px solid rgb(14, 165, 233); padding-left: 12px; position: relative; }
+
+.t8 .exp::before { content: ""; position: absolute; left: -6px; top: 4px; width: 10px; height: 10px; background: rgb(14, 165, 233); border-radius: 50%; }
+
+.t8 .skill-bar span { background: rgb(14, 165, 233); }
+
+.t9 { grid-template-columns: 1fr 1.5fr; }
+
+.t9 .side { order: -1; }
+
+.t9 .skill-bar span { background: rgb(5, 150, 105); }
+
+.t10 .header { background: linear-gradient(90deg, rgb(249, 115, 22), rgb(236, 72, 153)); color: white; margin: -18mm -18mm 16px; padding: 18mm; }
+
+.t10 .skill-bar span { background: linear-gradient(90deg, rgb(249, 115, 22), rgb(236, 72, 153)); }
+
+.t11 { background: rgb(17, 24, 39); color: rgb(209, 213, 219); }
+
+.t11 h1, .t11 h3 { color: white; }
+
+.t11 .skill-bar { background: rgb(55, 65, 81); }
+
+.t11 .skill-bar span { background: rgb(156, 163, 175); }
+
+.t12 { font-size: 13px; gap: 8px; }
+
+.t12 h1 { font-size: 20px; }
+
+.t12 h3 { font-size: 12px; margin: 4px 0px; }
+
+.photo { width: 90px; height: 90px; border-radius: 50%; object-fit: cover; border: 3px solid rgb(226, 232, 240); }
+
+.hide { display: none; }
+
+@media print {
+  body { background: white; }
+  header, .container > .card, .toolbar { display: none !important; }
+  .preview-wrap { box-shadow: none; }
+  .cv-page { margin: 0px; padding: 15mm; width: 210mm; min-height: 297mm; transform: none !important; }
+}
+------MultipartBoundary--q7KbtSF61qZRPB7g5wTPBgXZzxW5EWfT7N89qQ2F2h------
